@@ -68,20 +68,6 @@
    # Terminal 2 - Frontend (runs on port 3000)
    cd frontend
    npm start
-   ```
-
-4. **Test the Application:**
-   - Navigate to `http://localhost:3000`
-   - Click "Sign in with Google"
-   - Complete OAuth flow
-   - View user dashboard with profile info
-
-## 🔒 Security Features
-
-- Session-based authentication
-- CORS properly configured
-- Secure session cookies
-- Environment variables for sensitive data
-- Protected API routes with authentication middleware
+   
 
 The system is now ready for Google OAuth configuration and testing!
